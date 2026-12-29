@@ -1,0 +1,7 @@
+[
+  {"subject": "animal_welfare_vs_global_development", "period": "2023", "metric": "larger_amount", "basis": "listed", "source": "grants", "unit": "fund", "value": "global_development"},
+  {"subject": "ea_community", "period": "2023-06-16/2024-03-31", "metric": "amount", "basis": "recommended", "source": "march", "unit": "USD", "value": 1697882},
+  {"subject": "ea_community", "period": "2023-06-16/2024-03-31", "metric": "amount", "basis": "paid", "source": "march", "unit": "USD", "value": 1697882},
+  {"subject": "rethink_worldview", "period": "2023-06-16/2024-03-31", "metric": "amount", "basis": "paid", "source": "march", "unit": "USD", "value": 168000},
+  {"subject": "ea_community", "period": "last_1000", "metric": "acceptance", "basis": "all", "source": "fund", "unit": "percent", "value": 28.8, "denominator": 323}
+]

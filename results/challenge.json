@@ -1,0 +1,499 @@
+{
+  "counts": {
+    "planted_errors": 18,
+    "found": 18,
+    "found_by_lookup": 0,
+    "found_by_careful_lookup": 6,
+    "review_errors": 24,
+    "review_errors_found": 24,
+    "correct_claims": 30,
+    "correct_claims_flagged": 0,
+    "restated_claims": 24,
+    "restated_claims_flagged": 0
+  },
+  "planted_errors": [
+    {
+      "case": "Listed amount as the Animal Welfare total",
+      "control": 3,
+      "change": {
+        "value": "3003173.11"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Total as the listed count",
+      "control": 2,
+      "change": {
+        "value": "54"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Total of another fund",
+      "control": 7,
+      "change": {
+        "value": "3466313.11"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Right amount, wrong page",
+      "control": 7,
+      "change": {
+        "source": "grants"
+      },
+      "expected": "source",
+      "found": [
+        "source"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Listed count as the full count",
+      "control": 12,
+      "change": {
+        "value": "33"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Previous year carried forward",
+      "control": 15,
+      "change": {
+        "value": "1902983"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "First quarter as the total",
+      "control": 16,
+      "change": {
+        "value": "3"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Ranking reversed",
+      "control": 18,
+      "change": {
+        "value": "global_development"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Recommendations as payments",
+      "control": 21,
+      "change": {
+        "value": "1697882"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Accepted count as payments",
+      "control": 22,
+      "change": {
+        "value": "49"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Category sum as the payout",
+      "control": 21,
+      "change": {
+        "value": "1296792"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Payout as the category sum",
+      "control": 23,
+      "change": {
+        "value": "1386854"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Approved grant as paid",
+      "control": 26,
+      "change": {
+        "basis": "paid"
+      },
+      "expected": "value",
+      "found": [
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Reviewed rate as overall",
+      "control": 29,
+      "change": {
+        "value": "28.79",
+        "denominator": "323"
+      },
+      "expected": "denominator",
+      "found": [
+        "denominator",
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Report rate in the later window",
+      "control": 29,
+      "change": {
+        "value": "18.42",
+        "denominator": "266"
+      },
+      "expected": "denominator",
+      "found": [
+        "denominator",
+        "value"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": true
+    },
+    {
+      "case": "Right rate, wrong base",
+      "control": 27,
+      "change": {
+        "denominator": "173"
+      },
+      "expected": "denominator",
+      "found": [
+        "denominator"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Dollars labelled cents",
+      "control": 19,
+      "change": {
+        "unit": "USD_cents"
+      },
+      "expected": "unit",
+      "found": [
+        "unit"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    },
+    {
+      "case": "Report given as a calendar year",
+      "control": 21,
+      "change": {
+        "period": "2024"
+      },
+      "expected": "unsupported",
+      "found": [
+        "unsupported"
+      ],
+      "found_by_lookup": false,
+      "found_by_careful_lookup": false
+    }
+  ],
+  "review_errors": [
+    {
+      "case": "Ranking taken from the partial list",
+      "found": [
+        "partial_list"
+      ]
+    },
+    {
+      "case": "Two listed amounts that the totals reverse",
+      "found": [
+        "partial_list"
+      ]
+    },
+    {
+      "case": "Listed count beside the annual amount",
+      "found": [
+        "mixed_basis"
+      ]
+    },
+    {
+      "case": "Rates on two bases",
+      "found": [
+        "mixed_basis"
+      ]
+    },
+    {
+      "case": "Open year quoted as a full year",
+      "found": [
+        "unsupported"
+      ]
+    },
+    {
+      "case": "Two funds on two bases",
+      "found": [
+        "mixed_basis"
+      ]
+    },
+    {
+      "case": "Two years on two bases",
+      "found": [
+        "mixed_basis"
+      ]
+    },
+    {
+      "case": "Ranking from the list beside annual totals",
+      "found": [
+        "partial_list",
+        "mixed_basis"
+      ]
+    },
+    {
+      "case": "Million cut off at 3.4",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Percent cut off at 28.7",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Two decimals claimed for 28.3",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Cents labelled dollars",
+      "found": [
+        "unit"
+      ]
+    },
+    {
+      "case": "Dollars labelled cents",
+      "found": [
+        "unit"
+      ]
+    },
+    {
+      "case": "Thousands labelled millions",
+      "found": [
+        "unit"
+      ]
+    },
+    {
+      "case": "Percent labelled basis points",
+      "found": [
+        "unit"
+      ]
+    },
+    {
+      "case": "Fraction labelled percent",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Approved grant reported as paid",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Recommended amount reported as paid",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "One cent too much",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Digits below one cent",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "Reviewed rate on the full base",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "List total cited from a fund page",
+      "found": [
+        "source"
+      ]
+    },
+    {
+      "case": "Printed total reported as the sum of the lines",
+      "found": [
+        "value"
+      ]
+    },
+    {
+      "case": "A number in quotes",
+      "found": [
+        "value"
+      ]
+    }
+  ],
+  "restated_claims": [
+    {
+      "case": "Whole dollars, as printed",
+      "found": []
+    },
+    {
+      "case": "Whole dollars, as printed",
+      "found": []
+    },
+    {
+      "case": "Dollars and cents",
+      "found": []
+    },
+    {
+      "case": "Dollars and cents, from the list",
+      "found": []
+    },
+    {
+      "case": "Rounded to the dollar",
+      "found": []
+    },
+    {
+      "case": "Trailing zeros",
+      "found": []
+    },
+    {
+      "case": "Rounded to 1.39 million",
+      "found": []
+    },
+    {
+      "case": "Rounded to 1.7 million",
+      "found": []
+    },
+    {
+      "case": "Rounded to thousands",
+      "found": []
+    },
+    {
+      "case": "Cents exported as 346631311.0",
+      "found": []
+    },
+    {
+      "case": "Count exported as 49.0",
+      "found": []
+    },
+    {
+      "case": "Cents in scientific notation",
+      "found": []
+    },
+    {
+      "case": "9.3 percent",
+      "found": []
+    },
+    {
+      "case": "28.8 percent, one decimal",
+      "found": []
+    },
+    {
+      "case": "28.3 percent, as the report prints it",
+      "found": []
+    },
+    {
+      "case": "18.4 percent, as the report prints it",
+      "found": []
+    },
+    {
+      "case": "Total cited from the Animal Welfare page",
+      "found": []
+    },
+    {
+      "case": "Total cited from the Global Health page",
+      "found": []
+    },
+    {
+      "case": "Page cited by address",
+      "found": []
+    },
+    {
+      "case": "Rounded to 1,386.9 thousand",
+      "found": []
+    },
+    {
+      "case": "28 percent, no decimals",
+      "found": []
+    },
+    {
+      "case": "1842.1 basis points",
+      "found": []
+    },
+    {
+      "case": "Count in scientific notation",
+      "found": []
+    },
+    {
+      "case": "Exact figure repeated in rounded form",
+      "found": []
+    }
+  ]
+}

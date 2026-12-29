@@ -1,0 +1,7 @@
+[
+  {"subject": "animal_welfare", "period": "2023", "metric": "amount", "basis": "total", "source": "fund", "unit": "USD", "value": 3466313.11},
+  {"subject": "global_development", "period": "2023", "metric": "amount", "basis": "total", "source": "fund", "unit": "USD_million", "value": 3.36},
+  {"subject": "animal_welfare_vs_global_development", "period": "2023", "metric": "larger_amount", "basis": "total", "source": "fund", "unit": "fund", "value": "animal_welfare"},
+  {"subject": "ea_community", "period": "2023-06-16/2024-03-31", "metric": "amount", "basis": "paid", "source": "march", "unit": "USD", "value": 1386854},
+  {"subject": "ea_community", "period": "last_1000", "metric": "acceptance", "basis": "all", "source": "fund", "unit": "percent", "value": 9.3, "denominator": 1000}
+]

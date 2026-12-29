@@ -1,0 +1,52 @@
+{
+  "animal": {
+    "bytes": 2153874,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://funds.effectivealtruism.org/funds/animal-welfare",
+    "request_started": "2026-12-29T01:54:05+00:00",
+    "retrieved_utc": "2026-12-29T01:54:07+00:00",
+    "sha256": "c6cc3058832f90647f0ba310ecabe555250d09e4e456f82cff5973b9180f9d6d",
+    "status": 200,
+    "url": "https://funds.effectivealtruism.org/funds/animal-welfare"
+  },
+  "fund": {
+    "bytes": 1492439,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://funds.effectivealtruism.org/funds/ea-community",
+    "request_started": "2026-12-29T01:52:54+00:00",
+    "retrieved_utc": "2026-12-29T01:52:55+00:00",
+    "sha256": "369cca16b88982af49c8e5f1885bee71afb0ba8760591ab2ec7faa22e9253983",
+    "status": 200,
+    "url": "https://funds.effectivealtruism.org/funds/ea-community"
+  },
+  "grants": {
+    "bytes": 566142,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://funds.effectivealtruism.org/grants?fund=EA%2520Infrastructure%2520Fund",
+    "request_started": "2026-12-29T01:52:54+00:00",
+    "retrieved_utc": "2026-12-29T01:52:55+00:00",
+    "sha256": "775b7fdb78402e511c60a5d21325be3d52b4ab3e3053465b598ac8a3ea37cba6",
+    "status": 200,
+    "url": "https://funds.effectivealtruism.org/grants?fund=EA%2520Infrastructure%2520Fund"
+  },
+  "health": {
+    "bytes": 1053191,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://funds.effectivealtruism.org/funds/global-development",
+    "request_started": "2026-12-29T01:54:05+00:00",
+    "retrieved_utc": "2026-12-29T01:54:06+00:00",
+    "sha256": "1ffe48cf4b1d702977ce621b218e81ae27c521d6b357904bc75dae615853c175",
+    "status": 200,
+    "url": "https://funds.effectivealtruism.org/funds/global-development"
+  },
+  "march": {
+    "bytes": 200443,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://funds.effectivealtruism.org/payouts/march-2024-ea-infrastructure-fund-grant-recommendations",
+    "request_started": "2026-12-29T01:52:54+00:00",
+    "retrieved_utc": "2026-12-29T01:52:55+00:00",
+    "sha256": "a373316321e8710c7956a4df3a7c9a9cd457a886f2c01181d62b32fdfee46059",
+    "status": 200,
+    "url": "https://funds.effectivealtruism.org/payouts/march-2024-ea-infrastructure-fund-grant-recommendations"
+  }
+}

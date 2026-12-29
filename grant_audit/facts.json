@@ -1,0 +1,299 @@
+{
+  "flow": {
+    "approved": 93,
+    "desk": 677,
+    "evaluated": 323,
+    "rejected_after_review": 230
+  },
+  "march": {
+    "accepted": 49,
+    "applications": 266,
+    "approved_unpaid_cents": {
+      "rethink_worldview": 16800000,
+      "teaching_buyout": 605000
+    },
+    "categories": [
+      {
+        "cents": 45678000,
+        "count": 18,
+        "label": "EA Groups"
+      },
+      {
+        "cents": 31230400,
+        "count": 6,
+        "label": "EA-related Groups"
+      },
+      {
+        "cents": 7821600,
+        "count": 3,
+        "label": "EA Content"
+      },
+      {
+        "cents": 17995700,
+        "count": 6,
+        "label": "EA Services and Infrastructure"
+      },
+      {
+        "cents": 5300000,
+        "count": 2,
+        "label": "Effective Giving"
+      },
+      {
+        "cents": 21653500,
+        "count": 6,
+        "label": "Research"
+      }
+    ],
+    "evaluated": 173,
+    "paid_cents": 138685400,
+    "paid_count": 41,
+    "period": "2023-06-16/2024-03-31",
+    "printed_total_cents": 138685400,
+    "recommended_cents": 169788200,
+    "types_without_a_line": [
+      "Individual Funding"
+    ]
+  },
+  "totals": [
+    {
+      "cents": 33000000,
+      "count": 16,
+      "fund": "animal_welfare",
+      "year": 2017
+    },
+    {
+      "cents": 8326400,
+      "count": 1,
+      "fund": "ea_community",
+      "year": 2017
+    },
+    {
+      "cents": 1483800,
+      "count": 1,
+      "fund": "far_future",
+      "year": 2017
+    },
+    {
+      "cents": 48112600,
+      "count": 2,
+      "fund": "global_development",
+      "year": 2017
+    },
+    {
+      "cents": 229600000,
+      "count": 43,
+      "fund": "animal_welfare",
+      "year": 2018
+    },
+    {
+      "cents": 52293900,
+      "count": 9,
+      "fund": "ea_community",
+      "year": 2018
+    },
+    {
+      "cents": 96700200,
+      "count": 6,
+      "fund": "far_future",
+      "year": 2018
+    },
+    {
+      "cents": 0,
+      "count": 0,
+      "fund": "global_development",
+      "year": 2018
+    },
+    {
+      "cents": 66500000,
+      "count": 9,
+      "fund": "animal_welfare",
+      "year": 2019
+    },
+    {
+      "cents": 71900000,
+      "count": 18,
+      "fund": "ea_community",
+      "year": 2019
+    },
+    {
+      "cents": 191684700,
+      "count": 53,
+      "fund": "far_future",
+      "year": 2019
+    },
+    {
+      "cents": 562571600,
+      "count": 6,
+      "fund": "global_development",
+      "year": 2019
+    },
+    {
+      "cents": 172700000,
+      "count": 35,
+      "fund": "animal_welfare",
+      "year": 2020
+    },
+    {
+      "cents": 94800000,
+      "count": 16,
+      "fund": "ea_community",
+      "year": 2020
+    },
+    {
+      "cents": 114309700,
+      "count": 30,
+      "fund": "far_future",
+      "year": 2020
+    },
+    {
+      "cents": 429432000,
+      "count": 6,
+      "fund": "global_development",
+      "year": 2020
+    },
+    {
+      "cents": 412322700,
+      "count": 67,
+      "fund": "animal_welfare",
+      "year": 2021
+    },
+    {
+      "cents": 527502157,
+      "count": 101,
+      "fund": "ea_community",
+      "year": 2021
+    },
+    {
+      "cents": 404683100,
+      "count": 68,
+      "fund": "far_future",
+      "year": 2021
+    },
+    {
+      "cents": 1023301400,
+      "count": 6,
+      "fund": "global_development",
+      "year": 2021
+    },
+    {
+      "cents": 737193000,
+      "count": 101,
+      "fund": "animal_welfare",
+      "year": 2022
+    },
+    {
+      "cents": 1350803154,
+      "count": 335,
+      "fund": "ea_community",
+      "year": 2022
+    },
+    {
+      "cents": 1286659971,
+      "count": 320,
+      "fund": "far_future",
+      "year": 2022
+    },
+    {
+      "cents": 1114238948,
+      "count": 8,
+      "fund": "global_development",
+      "year": 2022
+    },
+    {
+      "cents": 346631311,
+      "count": 54,
+      "fund": "animal_welfare",
+      "year": 2023
+    },
+    {
+      "cents": 228350006,
+      "count": 103,
+      "fund": "ea_community",
+      "year": 2023
+    },
+    {
+      "cents": 563824500,
+      "count": 148,
+      "fund": "far_future",
+      "year": 2023
+    },
+    {
+      "cents": 335500000,
+      "count": 2,
+      "fund": "global_development",
+      "year": 2023
+    },
+    {
+      "cents": 456943911,
+      "count": 60,
+      "fund": "animal_welfare",
+      "year": 2024
+    },
+    {
+      "cents": 234806787,
+      "count": 44,
+      "fund": "ea_community",
+      "year": 2024
+    },
+    {
+      "cents": 623679099,
+      "count": 159,
+      "fund": "far_future",
+      "year": 2024
+    },
+    {
+      "cents": 93500000,
+      "count": 2,
+      "fund": "global_development",
+      "year": 2024
+    },
+    {
+      "cents": 603936200,
+      "count": 53,
+      "fund": "animal_welfare",
+      "year": 2025
+    },
+    {
+      "cents": 190298300,
+      "count": 40,
+      "fund": "ea_community",
+      "year": 2025
+    },
+    {
+      "cents": 115634000,
+      "count": 20,
+      "fund": "far_future",
+      "year": 2025
+    },
+    {
+      "cents": 142480906,
+      "count": 3,
+      "fund": "global_development",
+      "year": 2025
+    },
+    {
+      "cents": 1599932387,
+      "count": 46,
+      "fund": "animal_welfare",
+      "year": 2026
+    },
+    {
+      "cents": 23041000,
+      "count": 8,
+      "fund": "ea_community",
+      "year": 2026
+    },
+    {
+      "cents": 162345124,
+      "count": 21,
+      "fund": "far_future",
+      "year": 2026
+    },
+    {
+      "cents": 0,
+      "count": 0,
+      "fund": "global_development",
+      "year": 2026
+    }
+  ]
+}
