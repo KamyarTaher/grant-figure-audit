@@ -6,19 +6,36 @@ This Python prototype checks such figures before they go into a memo. You state 
 
 [Findings](results/replay.md) · [Test results](results/challenge.json) · [Corpus check](results/benchmark.json) · [Sources](grant_audit/sources.json)
 
+**How often does that comparison change?** The ranking reverses in two
+of 60 annual fund pairs in the [saved data](results/replay.md). Confidential
+grants and reporting dates are possible explanations. The check flags a difference
+in coverage. A reviewer still decides which source the memo needs.
+
+**How to count the tests.** The [328 development cases](results/benchmark.json)
+reuse these figures. They comprise 220 controls, 60 reversals and 48
+substitutions of a listed figure for an annual total. The smaller challenge
+below overlaps them. Do not add the two counts. The [proposed test on new
+publishers](PILOT.md) has no results yet.
+
 ## Try it
 
 Python 3.9 or later. It runs offline and has no dependencies.
 
 ```sh
 python3 -m grant_audit check examples/memo.json
-python3 -m grant_audit check examples/misleading.json
 python3 -m grant_audit replay
 python3 -m grant_audit challenge
 python3 -m grant_audit benchmark
 ```
 
-The first memo passes. The second returns findings on four of its five rows and exit status 1. Its first row is the ranking from the top of this page:
+The first memo passes. Run the misleading memo separately
+because its expected exit status is 1. It returns findings on four of five rows.
+
+```sh
+python3 -m grant_audit check examples/misleading.json
+```
+
+Its first row uses the ranking from the public list.
 
 ```json
 {"subject": "animal_welfare_vs_global_development", "period": "2023", "metric": "larger_amount",
